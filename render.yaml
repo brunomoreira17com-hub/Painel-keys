@@ -20,3 +20,4 @@ services:
         generateValue: true
       - key: SECRET_KEY
         generateValue: true
+      
